@@ -1,0 +1,5 @@
+{
+  "functions": {
+    "api/vendas.js": { "maxDuration": 60 }
+  }
+}
